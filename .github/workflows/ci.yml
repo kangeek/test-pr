@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-checks:
+    name: PR Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check README.md and LICENSE exist and are non-empty
+        run: |
+          for f in README.md LICENSE; do
+            if [ ! -s "$f" ]; then
+              echo "::error file=$f::$f is missing or empty"
+              exit 1
+            fi
+          done
+
+      - name: Check for leftover git conflict markers
+        run: |
+          if git grep -nE '^(<<<<<<< |=======$|>>>>>>> )' -- . ':!.github/workflows/ci.yml'; then
+            echo "::error::Found leftover git conflict markers"
+            exit 1
+          fi
+
+      - name: Check for DO_NOT_MERGE markers
+        run: |
+          if git grep -n 'DO_NOT_MERGE' -- . ':!.github/workflows/ci.yml'; then
+            echo "::error::Found DO_NOT_MERGE markers"
+            exit 1
+          fi
