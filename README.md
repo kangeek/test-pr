@@ -27,3 +27,16 @@ A small sandbox repository for practicing the pull request workflow: creating br
 7. **Address review feedback** by pushing additional commits to the same branch. Once approved, a maintainer will merge your pull request.
 
 If you find a problem or have a suggestion, please [open an issue](https://github.com/kangeek/test-pr/issues) first.
+
+## Practice Goals
+
+This repository helps you build confidence with key GitHub workflow skills:
+
+- Creating and switching between branches
+- Writing clear, descriptive commit messages
+- Opening pull requests and linking them to issues
+- Responding to code review feedback
+- Resolving merge conflicts
+- Merging pull requests and cleaning up branches
+
+Have an idea for a new practice scenario? Please [open an issue](https://github.com/kangeek/test-pr/issues) to suggest it, or submit a pull request that adds it!
