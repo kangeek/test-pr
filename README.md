@@ -40,3 +40,9 @@ This repository helps you build confidence with key GitHub workflow skills:
 - Merging pull requests and cleaning up branches
 
 Have an idea for a new practice scenario? Please [open an issue](https://github.com/kangeek/test-pr/issues) to suggest it, or submit a pull request that adds it!
+
+## License
+
+This project is licensed under the terms of the [LICENSE](LICENSE) file.
+
+By contributing, you agree that your contributions will be licensed under the MIT License.
