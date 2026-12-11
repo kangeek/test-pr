@@ -16,7 +16,7 @@ A small sandbox repository for practicing the pull request workflow: creating br
    ```
 4. **Make your changes** and commit them with a clear, descriptive message:
    ```bash
-   git add .
+   git add <file>
    git commit -m "Describe your change"
    ```
 5. **Push** your branch:
