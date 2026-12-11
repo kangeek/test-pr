@@ -27,3 +27,9 @@ A small sandbox repository for practicing the pull request workflow: creating br
 7. **Address review feedback** by pushing additional commits to the same branch. Once approved, a maintainer will merge your pull request.
 
 If you find a problem or have a suggestion, please [open an issue](https://github.com/kangeek/test-pr/issues) first.
+
+## License
+
+This project is licensed under the terms of the [LICENSE](LICENSE) file.
+
+By contributing, you agree that your contributions will be licensed under the MIT License.
