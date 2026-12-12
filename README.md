@@ -76,4 +76,3 @@ gh pr list
 gh pr checks
 gh pr merge --squash --delete-branch
 ```
-<!-- DO_NOT_MERGE: testing CI failure -->
