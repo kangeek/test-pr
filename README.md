@@ -46,3 +46,34 @@ Have an idea for a new practice scenario? Please [open an issue](https://github.
 This project is licensed under the terms of the [LICENSE](LICENSE) file.
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
+
+## Useful Commands
+
+Helpful `git` and `gh` CLI commands for this workflow:
+
+```bash
+# Check the state of your working tree and branches
+git status
+git branch -a
+
+# Create a branch and switch to it
+git checkout -b <your-branch-name>
+
+# Stage, commit, and push your changes
+git add <file>
+git commit -m "Describe your change"
+git push -u origin <your-branch-name>
+
+# Keep your branch up to date with main
+git fetch origin
+git merge origin/main
+
+# Work with issues and pull requests using the GitHub CLI
+gh issue list
+gh issue view <number>
+gh pr create --draft --title "Title" --body "Closes #<number>"
+gh pr list
+gh pr checks
+gh pr merge --squash --delete-branch
+```
+<!-- DO_NOT_MERGE: testing CI failure -->
